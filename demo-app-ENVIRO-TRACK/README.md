@@ -2,6 +2,11 @@
 
 ## OpenxAI Global AI Accelerator - ENVIRO-TRACK Submission
 
+**#gdg** - Australian Hack Node Submission
+
+### 🎥 Demo Video
+**Watch the full demo**: [Dead-Earth Project Demo](https://www.youtube.com/watch?v=ycHxKPoy2J8)
+
 ### Project Overview
 **Dead-Earth** is an AI-controlled 3D globe simulation that demonstrates the devastating effects of pollution and climate change on our planet. Users give natural language commands to the AI, which calculates realistic environmental impacts and controls the Earth's health in real-time.
 
@@ -19,6 +24,14 @@
 - **Command History**: Track all environmental actions and their impacts
 - **Educational Impact**: Visual demonstration of climate change effects
 - **Reset Functionality**: Restore Earth to healthy state
+
+### 🎓 **NEW: Educational Features for School Children**
+- **Interactive Learning Dashboard**: Guided learning paths with progress tracking
+- **Historical Timeline**: Major environmental events with real impact data
+- **Educational Tooltips**: Hover over metrics for scientific explanations
+- **Interactive Tutorials**: Learn by doing with guided experiments
+- **Achievement System**: Unlock badges and track learning progress
+- **Age-Appropriate Content**: Designed specifically for educational use
 
 ### 🛠️ Tech Stack
 - **Frontend**: Next.js 14 with TypeScript
@@ -62,6 +75,18 @@
    Navigate to [http://localhost:3000](http://localhost:3000)
 
 ### 🎮 How to Use
+
+#### Educational Learning Paths
+1. **Click "Learning Dashboard"** to access guided lessons
+2. **Choose a learning path** (Climate Basics, Pollution 101, etc.)
+3. **Complete interactive tutorials** to unlock new content
+4. **Track your progress** and earn achievements
+
+#### Historical Timeline
+1. **Click "Historical Timeline"** to explore environmental history
+2. **Watch the timeline play** through major events
+3. **Click on events** to learn about their environmental impact
+4. **Simulate historical events** to see their effects
 
 #### Natural Language Commands
 Instead of clicking buttons, type natural language commands like:
@@ -132,6 +157,15 @@ This project demonstrates:
 - **Immediate Feedback**: Real-time consequences of environmental actions
 - **AI Insights**: Intelligent analysis of complex environmental impacts
 - **Natural Language**: Intuitive interaction with environmental simulation
+
+### 🎓 **Perfect for Classroom Use**
+- **Structured Learning**: Progressive difficulty levels from beginner to advanced
+- **Interactive Experiments**: Students can test environmental scenarios safely
+- **Historical Context**: Real-world examples of environmental disasters
+- **Scientific Accuracy**: Based on real environmental data and research
+- **Engaging Interface**: Designed to keep students interested and motivated
+- **Assessment Tools**: Track student progress and understanding
+- **Cross-Curricular**: Integrates science, history, geography, and technology
 
 ### 🔧 Development
 

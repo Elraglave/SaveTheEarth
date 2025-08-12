@@ -6,7 +6,7 @@ export async function POST(request: NextRequest) {
       command,
       currentMetrics,
       pollutionLevel,
-      model = "deepseek-r1:8b",
+      model = "deepseek-r1:8b", // Default model
     } = await request.json();
 
     // Check for catastrophic events
