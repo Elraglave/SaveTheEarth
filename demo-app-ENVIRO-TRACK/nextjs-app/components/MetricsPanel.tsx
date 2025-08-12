@@ -225,8 +225,8 @@ export default function MetricsPanel({ metrics, pollutionLevel }: MetricsPanelPr
             <div className="flex items-center justify-between mb-2">
               <span className="text-gray-400">CO₂ Levels</span>
               <span className={`text-lg font-bold min-w-[4rem] text-right ${getMetricColor(metrics.co2Level, 'co2')}`}>
-                {metrics.co2Level.toFixed(0)} ppm
-              </span>
+            {metrics.co2Level.toFixed(0)} ppm
+          </span>
             </div>
             <div className="w-full bg-gray-700 rounded-full h-2">
               <div 
@@ -250,8 +250,8 @@ export default function MetricsPanel({ metrics, pollutionLevel }: MetricsPanelPr
             <div className="flex items-center justify-between mb-2">
               <span className="text-gray-400">Toxicity</span>
               <span className={`text-lg font-bold min-w-[3rem] text-right ${getMetricColor(metrics.toxicityLevel, 'toxicity')}`}>
-                {metrics.toxicityLevel.toFixed(1)}%
-              </span>
+            {metrics.toxicityLevel.toFixed(1)}%
+          </span>
             </div>
             <div className="w-full bg-gray-700 rounded-full h-2">
               <div 
@@ -275,9 +275,9 @@ export default function MetricsPanel({ metrics, pollutionLevel }: MetricsPanelPr
             <div className="flex items-center justify-between mb-2">
               <span className="text-gray-400">Temperature</span>
               <span className={`text-lg font-bold min-w-[4rem] text-right ${getMetricColor(metrics.temperature, 'temperature')}`}>
-                {metrics.temperature.toFixed(1)}°C
-              </span>
-            </div>
+            {metrics.temperature.toFixed(1)}°C
+          </span>
+        </div>
             <div className="w-full bg-gray-700 rounded-full h-2">
               <div 
                 className={`h-2 rounded-full transition-all duration-300 ${
@@ -301,8 +301,8 @@ export default function MetricsPanel({ metrics, pollutionLevel }: MetricsPanelPr
               <span className="text-gray-400">Population</span>
               <span className={`text-lg font-bold min-w-[4rem] text-right ${getMetricColor(metrics.humanPopulation / 1000000000, 'population')}`}>
                 {(metrics.humanPopulation / 1000000000).toFixed(1)}B
-              </span>
-            </div>
+          </span>
+        </div>
             <div className="w-full bg-gray-700 rounded-full h-2">
               <div 
                 className={`h-2 rounded-full transition-all duration-300 ${
@@ -325,8 +325,8 @@ export default function MetricsPanel({ metrics, pollutionLevel }: MetricsPanelPr
             <div className="flex items-center justify-between mb-2">
               <span className="text-gray-400">Ocean pH</span>
               <span className={`text-lg font-bold min-w-[3rem] text-right ${getMetricColor(metrics.oceanAcidity, 'oceanAcidity')}`}>
-                {metrics.oceanAcidity.toFixed(2)}
-              </span>
+            {metrics.oceanAcidity.toFixed(2)}
+          </span>
             </div>
             <div className="w-full bg-gray-700 rounded-full h-2">
               <div 
@@ -350,9 +350,9 @@ export default function MetricsPanel({ metrics, pollutionLevel }: MetricsPanelPr
             <div className="flex items-center justify-between mb-2">
               <span className="text-gray-400">Ice Loss</span>
               <span className={`text-lg font-bold min-w-[3rem] text-right ${getMetricColor(metrics.iceCapMelting, 'iceCapMelting')}`}>
-                {metrics.iceCapMelting.toFixed(1)}%
-              </span>
-            </div>
+            {metrics.iceCapMelting.toFixed(1)}%
+          </span>
+        </div>
             <div className="w-full bg-gray-700 rounded-full h-2">
               <div 
                 className={`h-2 rounded-full transition-all duration-300 ${
@@ -360,10 +360,10 @@ export default function MetricsPanel({ metrics, pollutionLevel }: MetricsPanelPr
                 }`}
                 style={{ width: `${metrics.iceCapMelting}%` }}
               ></div>
-            </div>
           </div>
         </div>
       </div>
+    </div>
 
       {/* Global Tooltip Container */}
       {hoveredMetric && (

@@ -746,7 +746,7 @@ export default function Home() {
         } else {
           // Modern era - crisis-level CO2 increase (scaled by speed)
           return {
-            ...prev,
+        ...prev,
             co2Level: calculateCO2Progression(currentYear, prev.co2Level),
             toxicityLevel: Math.min(prev.toxicityLevel + 0.02 * scaleFactor, 75),
             temperature: Math.min(prev.temperature + 0.08 * scaleFactor, 40),
@@ -810,19 +810,19 @@ export default function Home() {
           {/* Simulation Controls */}
           <div className="space-y-3 mb-4">
             <div className="flex gap-2">
-              <button
+            <button
                 onClick={toggleSimulation}
-                disabled={isProcessing}
+              disabled={isProcessing}
                 className="flex items-center gap-2 px-3 py-2 bg-blue-600 hover:bg-blue-700 disabled:bg-gray-600 rounded flex-1"
-              >
+            >
                 {simulation.isRunning ? <Pause size={16} /> : <Play size={16} />}
                 {simulation.isRunning ? 'Pause' : 'Start'} Simulation
-              </button>
-              <button
-                onClick={resetEarth}
-                className="flex items-center gap-2 px-3 py-2 bg-green-600 hover:bg-green-700 rounded"
-              >
-                <RotateCcw size={16} />
+            </button>
+            <button
+              onClick={resetEarth}
+              className="flex items-center gap-2 px-3 py-2 bg-green-600 hover:bg-green-700 rounded"
+            >
+              <RotateCcw size={16} />
                 Reset
               </button>
             </div>
@@ -1233,6 +1233,6 @@ export default function Home() {
            </div>
          </div>
        )}
-     </div>
-   )
- } 
+    </div>
+  )
+} 
